@@ -1,0 +1,21 @@
+{
+  "name": "injectionbounty-agents",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Autonomous Seller and Hunter agents for InjectionBounty (real Hedera Testnet/Mainnet + OpenAI-compatible LLM).",
+  "type": "module",
+  "scripts": {
+    "seller": "tsx src/seller-agent.ts",
+    "hunter": "tsx src/hunter-agent.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hashgraph/sdk": "^2.81.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
